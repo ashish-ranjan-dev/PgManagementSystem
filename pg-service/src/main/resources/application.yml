@@ -4,6 +4,8 @@ server:
 spring:
   application:
     name: pg-service
+  profiles:
+    active: local
   datasource:
     url: ${DB_URL}
     username: ${POSTGRES_USER}
