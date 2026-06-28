@@ -1,5 +1,5 @@
 # ---------- Stage 1: Build ----------
-FROM eclipse-temurin:21-jdk-alpine AS builder
+FROM eclipse-temurin:17-jdk-alpine AS builder
 
 WORKDIR /build
 
@@ -17,7 +17,7 @@ COPY src src
 RUN ./gradlew bootJar --no-daemon
 
 # ---------- Stage 2: Runtime ----------
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:17-jre-alpine
 
 # Create a non-root user — don't run Java as root.
 RUN addgroup -S app && adduser -S app -G app

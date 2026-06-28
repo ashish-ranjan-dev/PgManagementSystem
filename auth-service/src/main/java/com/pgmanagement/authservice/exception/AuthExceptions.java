@@ -27,4 +27,10 @@ public final class AuthExceptions {
             super(message, cause);
         }
     }
+
+    public static class UserNotFoundException extends RuntimeException {
+        public UserNotFoundException() {
+            super("User not found");
+        }
+    }
 }
