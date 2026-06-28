@@ -26,6 +26,4 @@ app:
     base-url: ${PG_SERVICE_URL:http://localhost:8082}
     internal-api-key: ${INTERNAL_API_KEY}
   cors:
-    # Comma-separated list. Override per environment via ALLOWED_ORIGINS env var.
-    # Default: only local dev front-ends.
     allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173}
